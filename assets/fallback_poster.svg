@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e104d"/>
+      <stop offset="55%" stop-color="#0d163b"/>
+      <stop offset="100%" stop-color="#070514"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="600" fill="url(#g)"/>
+  <circle cx="200" cy="255" r="56" fill="none" stroke="#8b5cf6" stroke-width="3" opacity="0.7"/>
+  <polygon points="186,232 224,255 186,278" fill="#c4b5fd"/>
+  <text x="200" y="355" fill="#f5f3ff" font-family="system-ui,sans-serif" font-size="22" font-weight="700" text-anchor="middle">AETHERSTREAM</text>
+  <text x="200" y="385" fill="#a5a1c4" font-family="system-ui,sans-serif" font-size="14" text-anchor="middle">Poster Fallback</text>
+</svg>
